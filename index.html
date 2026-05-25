@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ABD ELRAHAMAN & RADWA Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --bg:#faf7f2;
+  --text:#2d2d2d;
+  --gold:#b89b72;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+}
+
+.container{
+  width:min(90%,700px);
+  margin:auto;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px 20px;
+}
+
+.hero-content{
+  animation:fadeUp 1.2s ease;
+}
+
+.invite{
+  letter-spacing:4px;
+  text-transform:uppercase;
+  font-size:12px;
+  color:var(--gold);
+  margin-bottom:25px;
+}
+
+.names{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3rem,10vw,6rem);
+  font-weight:300;
+  line-height:1;
+  margin-bottom:20px;
+}
+
+.and{
+  color:var(--gold);
+  font-style:italic;
+}
+
+.date{
+  font-size:15px;
+  letter-spacing:2px;
+  margin-bottom:35px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 35px;
+  background:var(--text);
+  color:var(--white);
+  text-decoration:none;
+  border-radius:50px;
+  transition:.3s;
+  font-size:14px;
+  letter-spacing:2px;
+}
+
+.btn:hover{
+  background:var(--gold);
+  transform:translateY(-3px);
+}
+
+section{
+  padding:80px 0;
+  text-align:center;
+}
+
+h2{
+  font-family:'Cormorant Garamond',serif;
+  font-size:42px;
+  font-weight:400;
+  margin-bottom:25px;
+}
+
+.story p,
+.details p{
+  font-size:17px;
+  color:#555;
+}
+
+.details-box{
+  margin-top:40px;
+  display:grid;
+  gap:20px;
+}
+
+.card{
+  background:var(--white);
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.card h3{
+  margin-bottom:10px;
+  color:var(--gold);
+  font-size:14px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-top:40px;
+}
+
+.gallery img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+  border-radius:18px;
+  transition:.4s;
+}
+
+.gallery img:hover{
+  transform:scale(1.03);
+}
+
+.rsvp{
+  background:var(--white);
+  border-radius:25px;
+  padding:50px 25px;
+  box-shadow:0 5px 25px rgba(0,0,0,0.05);
+}
+
+form{
+  display:grid;
+  gap:18px;
+  margin-top:30px;
+}
+
+input,
+textarea{
+  width:100%;
+  padding:15px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  font-size:15px;
+  font-family:inherit;
+}
+
+textarea{
+  resize:none;
+  height:120px;
+}
+
+button{
+  border:none;
+  cursor:pointer;
+}
+
+footer{
+  text-align:center;
+  padding:50px 20px;
+  color:#777;
+  font-size:14px;
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+
+    <p class="invite">
+      Together With Their Families
+    </p>
+
+    <h1 class="names">
+      ABD ELRAHAMAN
+      <br>
+      <span class="and">&</span>
+      <br>
+      RADWA
+    </h1>
+
+    <p class="date">
+      June 4, 2025 • King Marute, Alexandria
+    </p>
+
+    <a href="#details" class="btn">
+      View Invitation
+    </a>
+
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story fade">
+  <div class="container">
+
+    <h2>Our Story</h2>
+
+    <p>
+      With love, laughter, and unforgettable memories,
+      we are excited to celebrate the beginning
+      of our forever together.
+    </p>
+
+  </div>
+</section>
+
+<!-- DETAILS -->
+<section id="details" class="details fade">
+  <div class="container">
+
+    <h2>Wedding Details</h2>
+
+    <div class="details-box">
+
+      <div class="card">
+        <h3>Date</h3>
+        <p>Wednesday, June 4, 2025</p>
+      </div>
+
+      <div class="card">
+        <h3>Time</h3>
+        <p>6:00 PM</p>
+      </div>
+
+      <div class="card">
+        <h3>Venue</h3>
+        <p>King Marute, Alexandria, Egypt</p>
+      </div>
+
+    </div>
+
+    <br><br>
+
+    <a class="btn"
+       href="https://maps.google.com/?q=King+Marute+Alexandria+Egypt"
+       target="_blank">
+       Open Location
+    </a>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="fade">
+  <div class="container">
+
+    <h2>Memories</h2>
+
+    <div class="gallery">
+
+      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop">
+
+    </div>
+
+  </div>
+</section>
+
+<!-- SHARE MEMORIES -->
+<section class="fade">
+  <div class="container">
+
+    <div class="rsvp">
+
+      <h2>Share Memories</h2>
+
+      <p>
+        Leave us a beautiful message
+        or upload your favorite memory with us ✨
+      </p>
+
+      <form>
+
+        <input type="text" placeholder="Your Name">
+
+        <textarea placeholder="Write something special..."></textarea>
+
+        <input type="file" accept="image/*">
+
+        <button class="btn">
+          Share Memory
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  ABD ELRAHAMAN & RADWA • June 4, 2025
+</footer>
+
+<script>
+
+const fades = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries => {
+
+  entries.forEach(entry => {
+
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+
+  });
+
+});
+
+fades.forEach(el => observer.observe(el));
+
+</script>
+
+</body>
+</html>
